@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Root Finder - CodeSpaces",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/root_finder.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "serverReadyAction": {
+        "pattern": "Root Finder web app listening on http://.*:(\\d+)",
+        "uriFormat": "http://localhost:%s",
+        "action": "openExternally"
+      }
+    }
+  ]
+}
